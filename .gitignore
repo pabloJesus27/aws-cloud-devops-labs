@@ -1,0 +1,15 @@
+# Claves y secretos: no se suben nunca
+*.pem
+*.key
+*.csv
+.env
+.env.*
+*credentials*
+*accessKeys*
+
+# Ruido
+*.zip
+.DS_Store
+node_modules/
+__pycache__/
+*.drawio.bkp
