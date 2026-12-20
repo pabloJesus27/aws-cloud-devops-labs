@@ -17,8 +17,9 @@ En cada práctica cuento qué había que hacer, cómo lo hice, qué salió y qu�
 | 07 | [Desplegar el contenedor en ECS con Fargate](07-ecs-fargate/) | nov 2026 |
 | 08 | [Diseño de la VPC de un banco (PCI-DSS)](08-vpc-banco-pci-dss/) | dic 2026 |
 | 09 | [Auditoría de una API en Node.js](09-auditoria-notes-api/) | dic 2026 |
+| 10 | [API serverless de cotizaciones con Lambda y API Gateway](10-lambda-api-cotizacion/) | dic 2026 |
 
-Me quedan por delante serverless, infraestructura como código, CI/CD, observabilidad y Kubernetes. Iré subiendo según las haga.
+Me quedan por delante infraestructura como código, CI/CD, observabilidad y Kubernetes. Iré subiendo según las haga.
 
 Los enunciados son del curso, así que no los copio. Lo cuento con mis palabras. Los IDs de cuenta, IPs y endpoints de las capturas están tapados.
 
